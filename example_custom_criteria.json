@@ -1,0 +1,5 @@
+{
+  "categories": ["vintage", "modern", "retro", "minimalist"],
+  "instructions": "Classify clothing by design era and aesthetic. Vintage = pre-1980s styling, Modern = contemporary 2010s+ designs, Retro = nostalgic 1980s-2000s revival, Minimalist = simple clean lines regardless of era",
+  "description": "clothing by design era"
+}
